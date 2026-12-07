@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Deep Tactical Background (#0B0B0F) -->
+  <rect width="64" height="64" rx="14" fill="#0B0B0F"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#1E2636" stroke-width="2"/>
+
+  <!-- Subtle Corner Target Reticle Ticks -->
+  <path d="M9 17V11C9 9.89543 9.89543 9 11 9H17" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55 17V11C55 9.89543 54.1046 9 53 9H47" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M9 47V53C9 54.1046 9.89543 55 11 55H17" stroke="#FF8C24" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55 47V53C55 54.1046 54.1046 55 53 55H47" stroke="#FF8C24" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Futuristic Angular FPS Letter "W" (WarzoneSurvival) -->
+  <!-- Left Wing Blade -->
+  <polygon points="10,16 18.5,16 24.5,41 32,25 32,37 23.5,51 19,51" fill="#F4F7FB"/>
+  <!-- Right Wing Tactical Shading Facet -->
+  <polygon points="54,16 45.5,16 39.5,41 32,25 32,37 40.5,51 45,51" fill="#CBD5E1"/>
+
+  <!-- Central Energy Chevron Apex (#FF8C24) -->
+  <polygon points="32,22 38,35 34.5,38 32,32.5 29.5,38 26,35" fill="#FF8C24"/>
+  <!-- Top Tactical Sight Diamond (#38BDF8) -->
+  <polygon points="32,12 34.8,16.5 32,20 29.2,16.5" fill="#38BDF8"/>
+</svg>
